@@ -1,0 +1,11 @@
+{
+  "name": "niis-comm-marketplace",
+  "owner": { "name": "Pôle communication NIIS 2027" },
+  "plugins": [
+    {
+      "name": "niis-comm",
+      "source": "./",
+      "description": "Concevoir puis challenger les posts NIIS 2027 par campagne, avec le connecteur Canva."
+    }
+  ]
+}
