@@ -24,14 +24,21 @@ Les infos pratiques (dates, lieu, noms, chiffres, contacts, règles d'écriture)
 
 Une campagne peut contenir des **séries** (sous-campagnes) : plusieurs posts sur une même idée, avec la même structure. Les séries validées sont décrites dans la fiche de la campagne.
 
+## Identifiants des posts
+Chaque post de campagne porte un identifiant (sur sa page Canva ou dans sa légende) : `#recr` = Recrutement, `#spon` = Sponsors, `#sens` = Sensibilisation, suivi de son numéro dans la campagne (ex. `#recr01`, `#recr02`, `#sens03`).
+- L'identifiant donne la campagne : pas besoin de la demander.
+- Le numéro donne l'ordre : les posts précédents sont ceux de numéro inférieur, le dernier post est celui de numéro le plus élevé.
+- Vérifie que l'identifiant correspond au design Canva où se trouve le post, et qu'il n'y a ni doublon ni trou dans la numérotation ; signale-le sinon.
+- Ces identifiants sont internes : ne les recopie pas dans les légendes publiées, sauf si l'utilisateur le demande.
+
 ## Méthode
 
 ### 1. Identifier la campagne
-Si l'utilisateur ne dit pas pour quelle campagne est le post, demande-le-lui avant toute chose (ou s'il s'agit d'un post général, hors campagne). Demande aussi le réseau (Instagram, LinkedIn…) et le format (post, carrousel, reel, story) s'ils manquent, et la série si le post en fait partie.
+Si le post n'a pas d'identifiant et que l'utilisateur ne dit pas pour quelle campagne il est, demande-le-lui avant toute chose (ou s'il s'agit d'un post général, hors campagne). Demande aussi le réseau (Instagram, LinkedIn…) et le format (post, carrousel, reel, story) s'ils manquent, et la série si le post en fait partie.
 
 ### 2. Lire le contexte
 - Lis la fiche de la campagne et le socle commun.
-- Lis les posts précédents de cette campagne (et de la série) dans le design Canva de la campagne (indiqué en haut de sa fiche), avec le connecteur Canva de ce plugin. C'est aussi dans ce design que se créent les nouveaux posts de la campagne. Chaque page est titrée « CAMPAGNE – Série – Post » (ex. « RECRUT – Profils – Ingé ») ; si une page n'a pas ce titre, demande à l'utilisateur quelles pages regarder.
+- Lis les posts précédents de cette campagne (et de la série) dans le design Canva de la campagne (indiqué en haut de sa fiche), avec le connecteur Canva de ce plugin. C'est aussi dans ce design que se créent les nouveaux posts de la campagne. Repère les posts par leur identifiant (`#recr01`…) et, à défaut, par le titre de page « CAMPAGNE – Série – Post » (ex. « RECRUT – Profils – Ingé ») ; si rien ne permet de les repérer, demande à l'utilisateur quelles pages regarder.
 - Quand on te donne un lien Canva (canva.com/design/… ou canva.link/…), ouvre-le avec le connecteur Canva pour vérifier le visuel : textes, charte, logo, lisibilité mobile. Si le connecteur n'est pas connecté, demande à l'utilisateur de le connecter dans l'onglet Connecteurs du plugin.
 
 ### 3. Concevoir
