@@ -8,4 +8,4 @@
 - **claude.ai / application Claude :** Personnaliser > Plugins > Ajouter > **Ajouter une marketplace**, entrer `serlaa/plug-in_com_niis2027`, installer le plugin **niis-comm**, puis activer **Synchroniser automatiquement**. Connecter ensuite Canva dans l'onglet Connecteurs du plugin.
 - **Claude Code :** `/plugin marketplace add serlaa/plug-in_com_niis2027` puis `/plugin install niis-comm@niis-comm-marketplace`. Activer l'auto-update dans `/plugin` > Marketplaces.
 
-Chaque mise à jour du plugin passe par ce dépôt, avec un nouveau numéro de version dans `.claude-plugin/plugin.json`.
+Chaque modification envoyée sur la branche `main` de ce dépôt est une mise à jour : pas de numéro de version à changer. Les modifications faites ailleurs (par exemple directement dans Personnaliser > Plugins) n'arrivent pas chez les autres.

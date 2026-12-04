@@ -1,7 +1,8 @@
 {
   "name": "niis-comm",
   "displayName": "NIIS 2027 – Pôle comm",
-  "version": "2.3.2",
   "description": "Outils du pôle communication de la NIIS 2027 : skill pour concevoir puis challenger les posts par campagne (recrutement, sponsors, sensibilisation), et connecteur Canva pour vérifier les visuels.",
-  "author": { "name": "Pôle communication NIIS 2027" }
+  "author": {
+    "name": "Pôle communication NIIS 2027"
+  }
 }
