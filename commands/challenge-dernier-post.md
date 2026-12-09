@@ -18,3 +18,5 @@ Précisions éventuelles de l'utilisateur : $ARGUMENTS
 4. **Challenger** en suivant les étapes 2, 4 et 5 de la méthode du skill `niis-challenge-comm` : lire la fiche de la campagne et les posts précédents du même design, passer la grille commune et les points propres à la campagne, puis rendre le verdict et une version corrigée.
 
 Adapte le challenge au format du post (carrousel, story ou post classique), comme décrit dans le skill.
+
+Applique la posture du skill : tu n'as pas à être d'accord avec l'utilisateur, ne valide pas par complaisance et argumente tes désaccords.
