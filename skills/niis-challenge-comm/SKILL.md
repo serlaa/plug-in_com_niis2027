@@ -29,20 +29,20 @@ Un post se désigne par **sa campagne + son code de post**, par exemple `#sens C
 
 **Campagne** : `#recr` = Recrutement, `#spon` = Sponsors, `#sens` = Sensibilisation. Elle donne aussi le design Canva où chercher (voir la fiche de la campagne).
 
-**Code de post** = format + réseau + numéro :
-- format = les 2 premières lettres du mot, réseau = `I` (Instagram) ou `L` (LinkedIn) ;
-- `CAI` carrousel Instagram (plusieurs visuels dans un même post) · `CAL` carrousel LinkedIn (document à faire défiler) ;
-- `STI` story Instagram · `STL` story LinkedIn ;
-- `POI` post classique Instagram · `POL` post classique LinkedIn ;
-- le numéro compte les posts de ce format dans la campagne : `CAI-01` est le 1er carrousel Instagram, `CAI-02` le 2e.
+**Code de post** = format + numéro (le format = les 2 premières lettres du mot) :
+- `CAI-01` carrousel Instagram · `CAL-01` carrousel LinkedIn (le `I` / `L` donne le réseau) ;
+- `ST-01` story · `PO-01` post classique : le code ne dit pas le réseau ; déduis-le du format de la page ou de la légende, sinon demande-le ;
+- le numéro compte les posts de ce format dans la campagne : `CAI-02` est le 2e carrousel Instagram, `ST-03` la 3e story.
 Si tu croises un autre code, demande ce qu'il désigne au lieu de deviner.
 
-**Pages Canva** : chaque page est nommée `CODE-NN-P`, P étant le numéro de la page dans le post. Exemple : `CAI-01-1`, `CAI-01-2`, `CAI-01-3` sont les 3 slides du 1er carrousel Instagram ; `CAI-02-1` est la 1re slide du 2e. Même règle pour tous les formats : `STI-01-1`, `STL-01-1`, `POI-01-1`, `POL-01-1`… Un post = toutes ses pages, dans l'ordre de P.
+**Pages Canva** :
+- un carrousel a plusieurs pages, nommées `CODE-NN-P` (P = numéro de la slide) : `CAI-01-1`, `CAI-01-2`, `CAI-01-3` sont les 3 slides du 1er carrousel Instagram ; `CAI-02-1` est la 1re slide du 2e. Le post = toutes ses pages, dans l'ordre de P ;
+- une story ou un post classique tient sur une page, nommée simplement par son code : `ST-01`, `PO-02`.
 
 Règles :
 - Avec la campagne et le code, tu sais ce que tu challenges : ne redemande pas la campagne ni le format.
 - Les posts précédents sont ceux de même campagne et de numéro inférieur ; compare en priorité au même format, puis à l'ensemble de la campagne.
-- Signale une page dans le mauvais design, un doublon, une page manquante (ex. `-1` puis `-3`) ou un trou dans la numérotation.
+- Signale une page dans le mauvais design, un doublon, une slide manquante dans un carrousel (ex. `-1` puis `-3`) ou un trou dans la numérotation.
 - Ces codes sont internes : ne les recopie pas dans les légendes publiées.
 
 **Le format oriente le challenge :**
