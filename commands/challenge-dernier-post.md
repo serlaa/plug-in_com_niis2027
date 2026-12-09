@@ -17,4 +17,4 @@ Précisions éventuelles de l'utilisateur : $ARGUMENTS
 3. **Demander la légende** si elle n'est pas dans le design (le texte du post Instagram ou LinkedIn), et le réseau s'il n'est pas évident.
 4. **Challenger** en suivant les étapes 2, 4 et 5 de la méthode du skill `niis-challenge-comm` : lire la fiche de la campagne et les posts précédents du même design, passer la grille commune et les points propres à la campagne, puis rendre le verdict et une version corrigée.
 
-Repère aussi le code de format s'il y en a un (`CAI-` carrousel Instagram, `CAL-` carrousel LinkedIn, ou un autre code à faire préciser) et adapte le challenge au format, comme décrit dans le skill.
+Repère aussi le code de format s'il y en a un (`CAI`/`CAL` carrousel, `STI`/`STL` story, `POI`/`POL` post classique ; `I` = Instagram, `L` = LinkedIn) et adapte le challenge au format, comme décrit dans le skill.

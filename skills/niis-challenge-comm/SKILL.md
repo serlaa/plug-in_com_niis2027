@@ -30,9 +30,11 @@ Chaque post de campagne porte un identifiant (sur sa page Canva ou dans sa lége
 - Le numéro donne l'ordre : les posts précédents sont ceux de numéro inférieur, le dernier post est celui de numéro le plus élevé.
 - Vérifie que l'identifiant correspond au design Canva où se trouve le post, et qu'il n'y a ni doublon ni trou dans la numérotation ; signale-le sinon.
 - Un post peut aussi porter un code de format, qui donne le réseau et le format :
-  - `CAI-01`, `CAI-02`… = carrousel Instagram (plusieurs visuels dans un même post) ;
-  - `CAL-01`, `CAL-02`… = carrousel LinkedIn (document PDF à faire défiler).
-  Un design de campagne mélange plusieurs formats (stories, carrousels, posts classiques, Instagram et LinkedIn). Si tu croises un autre code que tu ne connais pas, demande ce qu'il désigne au lieu de deviner.
+  le code = les 2 premières lettres du format + `I` (Instagram) ou `L` (LinkedIn), puis un numéro.
+  - `CAI-01` carrousel Instagram (plusieurs visuels dans un même post) · `CAL-01` carrousel LinkedIn (document à faire défiler) ;
+  - `STI-01` story Instagram · `STL-01` story LinkedIn ;
+  - `POI-01` post classique Instagram · `POL-01` post classique LinkedIn.
+  Un design de campagne mélange plusieurs formats. Si tu croises un autre code, demande ce qu'il désigne au lieu de deviner.
 - Le format oriente le challenge :
   - **carrousel** : la 1re slide doit arrêter le scroll et donner envie de faire défiler, une idée par slide, une progression logique, l'appel à l'action sur la dernière slide ;
   - **story** : lisible en 3 secondes, un seul message, un élément interactif (sondage, question, lien, compte à rebours) ;
