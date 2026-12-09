@@ -1,19 +1,17 @@
 ---
-description: Retrouve un post NIIS 2027 dans Canva grâce à son identifiant (ex. #recr03) et le challenge directement.
-argument-hint: "#recr03 | CAI-01 | STI-02 | POL-01"
+description: Retrouve un post NIIS 2027 dans Canva grâce à sa campagne et son code (ex. #sens CAI-01) et le challenge directement.
+argument-hint: "#sens CAI-01 | #recr STI-02 | #spon POL-01"
 ---
 
-Challenge le post dont l'identifiant est : $ARGUMENTS
+Challenge le post : $ARGUMENTS
 
-Utilise le skill `niis-challenge-comm`.
+Utilise le skill `niis-challenge-comm` (voir sa partie « Identifiants des posts »).
 
-1. **Lire l'identifiant.** Il commence par `#recr` (Recrutement), `#spon` (Sponsors) ou `#sens` (Sensibilisation), suivi d'un numéro. Ce peut aussi être un code de format (`CAI-01`, `STI-02`, `POL-01`…) : dans ce cas, cherche ce code dans les designs de campagne. Si aucun identifiant n'est donné ou s'il ne correspond à aucun de ces formats, demande-le avant de continuer.
-2. **Retrouver le post dans Canva.** Avec le connecteur Canva, ouvre le design de la campagne correspondante :
+1. **Lire la demande.** Elle contient une campagne (`#recr`, `#spon` ou `#sens`) et un code de post (`CAI`, `CAL`, `STI`, `STL`, `POI` ou `POL`, suivi d'un numéro, ex. `CAI-01`). S'il manque la campagne ou le code, demande-le avant de continuer.
+2. **Retrouver le post dans Canva.** Avec le connecteur Canva, ouvre le design de la campagne :
    - `#recr` → « Posts recrutement étudiant NIIS2027 »
    - `#spon` → « Posts sponsors/partenaires NIIS2027 »
    - `#sens` → « Posts sensibilisation NIIS2027 »
-   Cherche la ou les pages qui portent exactement cet identifiant (dans le titre ou le texte de la page ; un carrousel peut en avoir plusieurs). S'il n'y est pas, cherche aussi dans « Posts généraux NIIS2027 ». S'il reste introuvable, dis-le et demande le lien Canva, sans challenger un autre post à la place.
-3. **Confirmer en une ligne** le design et les pages trouvés, puis enchaîner sans attendre.
-4. **Challenger directement** avec les étapes 2, 4 et 5 de la méthode du skill : fiche de la campagne, posts précédents (identifiants de numéro inférieur dans le même design), grille commune et points propres à la campagne, verdict et version corrigée. Si la légende n'est pas dans le design, challenge le visuel et demande la légende à la fin.
-
-Repère aussi le code de format s'il y en a un (`CAI`/`CAL` carrousel, `STI`/`STL` story, `POI`/`POL` post classique ; `I` = Instagram, `L` = LinkedIn) et adapte le challenge au format, comme décrit dans le skill.
+   Récupère toutes les pages nommées `CODE-NN-…` (ex. `CAI-01-1`, `CAI-01-2`…), dans l'ordre de leur dernier numéro : ensemble, elles forment le post. Si aucune page ne porte ce code, dis-le et demande le lien Canva, sans challenger un autre post à la place.
+3. **Confirmer en une ligne** le design, le code et le nombre de pages trouvées, puis enchaîner sans attendre.
+4. **Challenger directement** avec les étapes 2, 4 et 5 de la méthode du skill : fiche de la campagne, posts précédents de la campagne (même format en priorité), grille commune, critères du format et points propres à la campagne, verdict et version corrigée. Si la légende n'est pas dans le design, challenge le visuel et demande la légende à la fin.

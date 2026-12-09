@@ -25,31 +25,39 @@ Les infos pratiques (dates, lieu, noms, chiffres, contacts, règles d'écriture)
 Une campagne peut contenir des **séries** (sous-campagnes) : plusieurs posts sur une même idée, avec la même structure. Les séries validées sont décrites dans la fiche de la campagne.
 
 ## Identifiants des posts
-Chaque post de campagne porte un identifiant (sur sa page Canva ou dans sa légende) : `#recr` = Recrutement, `#spon` = Sponsors, `#sens` = Sensibilisation, suivi de son numéro dans la campagne (ex. `#recr01`, `#recr02`, `#sens03`).
-- L'identifiant donne la campagne : pas besoin de la demander.
-- Le numéro donne l'ordre : les posts précédents sont ceux de numéro inférieur, le dernier post est celui de numéro le plus élevé.
-- Vérifie que l'identifiant correspond au design Canva où se trouve le post, et qu'il n'y a ni doublon ni trou dans la numérotation ; signale-le sinon.
-- Un post peut aussi porter un code de format, qui donne le réseau et le format :
-  le code = les 2 premières lettres du format + `I` (Instagram) ou `L` (LinkedIn), puis un numéro.
-  - `CAI-01` carrousel Instagram (plusieurs visuels dans un même post) · `CAL-01` carrousel LinkedIn (document à faire défiler) ;
-  - `STI-01` story Instagram · `STL-01` story LinkedIn ;
-  - `POI-01` post classique Instagram · `POL-01` post classique LinkedIn.
-  Un design de campagne mélange plusieurs formats. Si tu croises un autre code, demande ce qu'il désigne au lieu de deviner.
-- Le format oriente le challenge :
-  - **carrousel** : la 1re slide doit arrêter le scroll et donner envie de faire défiler, une idée par slide, une progression logique, l'appel à l'action sur la dernière slide ;
-  - **story** : lisible en 3 secondes, un seul message, un élément interactif (sondage, question, lien, compte à rebours) ;
-  - **post classique** : un visuel fort et une accroche dans la 1re ligne de la légende.
-  Compare un post aux posts précédents du même format, en plus de la campagne.
-- Ces identifiants sont internes : ne les recopie pas dans les légendes publiées, sauf si l'utilisateur le demande.
+Un post se désigne par **sa campagne + son code de post**, par exemple `#sens CAI-01`.
+
+**Campagne** : `#recr` = Recrutement, `#spon` = Sponsors, `#sens` = Sensibilisation. Elle donne aussi le design Canva où chercher (voir la fiche de la campagne).
+
+**Code de post** = format + réseau + numéro :
+- format = les 2 premières lettres du mot, réseau = `I` (Instagram) ou `L` (LinkedIn) ;
+- `CAI` carrousel Instagram (plusieurs visuels dans un même post) · `CAL` carrousel LinkedIn (document à faire défiler) ;
+- `STI` story Instagram · `STL` story LinkedIn ;
+- `POI` post classique Instagram · `POL` post classique LinkedIn ;
+- le numéro compte les posts de ce format dans la campagne : `CAI-01` est le 1er carrousel Instagram, `CAI-02` le 2e.
+Si tu croises un autre code, demande ce qu'il désigne au lieu de deviner.
+
+**Pages Canva** : chaque page est nommée `CODE-NN-P`, P étant le numéro de la page dans le post. Exemple : `CAI-01-1`, `CAI-01-2`, `CAI-01-3` sont les 3 slides du 1er carrousel Instagram ; `CAI-02-1` est la 1re slide du 2e. Même règle pour tous les formats : `STI-01-1`, `STL-01-1`, `POI-01-1`, `POL-01-1`… Un post = toutes ses pages, dans l'ordre de P.
+
+Règles :
+- Avec la campagne et le code, tu sais ce que tu challenges : ne redemande pas la campagne ni le format.
+- Les posts précédents sont ceux de même campagne et de numéro inférieur ; compare en priorité au même format, puis à l'ensemble de la campagne.
+- Signale une page dans le mauvais design, un doublon, une page manquante (ex. `-1` puis `-3`) ou un trou dans la numérotation.
+- Ces codes sont internes : ne les recopie pas dans les légendes publiées.
+
+**Le format oriente le challenge :**
+- **carrousel** : la 1re slide arrête le scroll et donne envie de faire défiler, une idée par slide, une progression logique, l'appel à l'action sur la dernière slide ;
+- **story** : lisible en 3 secondes, un seul message, un élément interactif (sondage, question, lien, compte à rebours) ;
+- **post classique** : un visuel fort et une accroche dans la 1re ligne de la légende.
 
 ## Méthode
 
 ### 1. Identifier la campagne
-Si le post n'a pas d'identifiant et que l'utilisateur ne dit pas pour quelle campagne il est, demande-le-lui avant toute chose (ou s'il s'agit d'un post général, hors campagne). Demande aussi le réseau (Instagram, LinkedIn…) et le format (post, carrousel, reel, story) s'ils manquent, et la série si le post en fait partie.
+Si le post n'a pas de code et que l'utilisateur ne dit pas pour quelle campagne il est, demande-le-lui avant toute chose (ou s'il s'agit d'un post général, hors campagne). Demande aussi le réseau (Instagram, LinkedIn…) et le format (post, carrousel, reel, story) s'ils manquent, et la série si le post en fait partie.
 
 ### 2. Lire le contexte
 - Lis la fiche de la campagne et le socle commun.
-- Lis les posts précédents de cette campagne (et de la série) dans le design Canva de la campagne (indiqué en haut de sa fiche), avec le connecteur Canva de ce plugin. C'est aussi dans ce design que se créent les nouveaux posts de la campagne. Repère les posts par leur identifiant (`#recr01`…) et, à défaut, par le titre de page « CAMPAGNE – Série – Post » (ex. « RECRUT – Profils – Ingé ») ; si rien ne permet de les repérer, demande à l'utilisateur quelles pages regarder.
+- Lis les posts précédents de cette campagne (et de la série) dans le design Canva de la campagne (indiqué en haut de sa fiche), avec le connecteur Canva de ce plugin. C'est aussi dans ce design que se créent les nouveaux posts de la campagne. Repère les posts par le nom de leurs pages (`CAI-01-1`…) et, à défaut, par le titre de page « CAMPAGNE – Série – Post » (ex. « RECRUT – Profils – Ingé ») ; si rien ne permet de les repérer, demande à l'utilisateur quelles pages regarder.
 - Quand on te donne un lien Canva (canva.com/design/… ou canva.link/…), ouvre-le avec le connecteur Canva pour vérifier le visuel : textes, charte, logo, lisibilité mobile. Si le connecteur n'est pas connecté, demande à l'utilisateur de le connecter dans l'onglet Connecteurs du plugin.
 
 ### 3. Concevoir
