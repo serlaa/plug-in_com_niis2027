@@ -31,7 +31,7 @@ Une série = plusieurs posts construits sur une même idée, avec la même struc
 ### Série « Profils étudiants » (en cours)
 - Concept : un post par profil d'étudiant (ingé, fac, commerce, créa, social-santé) + un post « Trouve ton profil » à épingler, et une story à la une par profil.
 - Règles : un seul profil par post, l'angle, l'accroche et les mots qui marchent du profil (voir `references/guides-cibles.md`), même structure visuelle et même pied de légende d'un post à l'autre.
-- Canva : pages de la série dans « Posts recrutement étudiant NIIS2027 ». Textes : fichier « serie-profils-etudiants » du pôle comm.
+- Canva : pages de la série dans « Posts recrutement étudiant NIIS2027 ». Les textes et le pied de légende commun se lisent dans ces pages.
 
 ### Autres séries
 Ajoutées ici une fois validées par le pôle comm.
