@@ -38,6 +38,8 @@ Pour faire passer le message au sein des entreprises (LinkedIn, mail) :
 - « Proposez à vos collègues de découvrir [association] : bénévolat, collecte, prêt de compétences. »
 - « Votre entreprise veut agir ? Écrivez-nous. » (passerelle vers la campagne Sponsors)
 
+Hashtags : #NIIS2027 #InnovationSolidaire #HebergementDUrgence #IRIIG #Lyon, plus le compte de l'association citée.
+
 ## Séries (sous-campagnes) issues de la stratégie
 ### « Zoom sur une asso »
 Une association par post (J'accueille by SINGA, Fondation Acolea, Gaïa Lyon, L'Entreprise des Possibles, Bureaux du Cœur, Habitat & Humanisme Rhône, Lazare). Même structure à chaque fois : qui elle est, ce qu'elle fait, un chiffre ou une histoire, comment l'aider. Nom, logo et compte de l'association exacts et tagués ; contenu relu par l'association si possible.
@@ -53,7 +55,7 @@ Ajoutées ici une fois validées par le pôle comm.
 
 ## Points de challenge propres à la campagne
 1. Les associations et les personnes concernées sont au centre ; la NIIS n'est que le relais.
-2. Chaque chiffre est sourcé et cohérent avec les autres posts (même valeur, même source).
+2. Chaque chiffre est sourcé et cohérent avec les autres posts (même valeur, même source) : vérifie-le dans `references/infos-pratiques.md`, et attention à ne pas confondre sans domicile et sans abri.
 3. Respect et dignité : pas de misérabilisme, pas de photo de personne identifiable sans accord, vocabulaire juste (« personnes sans domicile », pas « SDF »).
 4. Un seul message par post : un chiffre, une association ou une idée.
 5. Le post fait réagir : l'appel à l'action pousse à une réaction concrète (commenter, partager, en parler dans son équipe ou son entreprise, suivre ou soutenir l'association).

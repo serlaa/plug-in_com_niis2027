@@ -5,7 +5,7 @@
 - Charte : orange #FF751F (dominante), bleu nuit #032989, bleu #1159EF, anthracite #2F3032 (texte, fonds sombres). Police Nunito (titres Black 40, sous-titres ExtraBold 24, texte Light 14). Visuels depuis le kit Canva NIIS.
 - Logos : IRIIG et Dynergie d'abord, SOLIDA' ensuite, partenaires en taille moyenne, labels en petit.
 - Le pôle comm est le seul à publier et valide tout ce qui sort avec le logo NIIS.
-- Hashtags : #NIIS2027 #InnovationSolidaire #HebergementDUrgence #IRIIG #Lyon (à adapter au post).
+- Hashtags : socle #NIIS2027 #InnovationSolidaire #IRIIG #Lyon, complété selon la campagne (voir la fiche campagne ; #HebergementDUrgence pour Sensibilisation et Sponsors).
 
 ## Ce qui change selon le réseau
 | | Instagram | LinkedIn |
@@ -19,5 +19,5 @@
 | Légende | Courte, lien en bio ou en story (pas de lien cliquable dans la légende) | Plus longue, en récit, partenaires tagués, lien direct possible |
 | Ce qui fait réagir | Partages, enregistrements, réponses en story | Commentaires, relais par les profils perso de l'équipe (qui touchent plus de monde que la page) |
 
-TikTok (optionnel) : étudiants, ton décalé et spontané, coulisses et face caméra.
-Mail : géré avec les pôles participants (écoles) et partenariats (entreprises), voir les guides du pôle comm.
+TikTok (optionnel) : étudiants, tutoiement, ton décalé et spontané, coulisses et face caméra.
+Mail : géré avec les pôles participants (écoles) et partenariats (entreprises), voir `references/guides-cibles.md`.

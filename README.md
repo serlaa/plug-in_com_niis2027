@@ -4,7 +4,6 @@
 - Connecteur Canva officiel (https://mcp.canva.com/mcp) : chaque membre le connecte avec son propre compte Canva (onglet Connecteurs du plugin).
 - Commande `/challenge-post #sens CAI-01` (ou `#recr ST-02`, `#spon PO-01`) : retrouve le post dans le Canva de la campagne et le challenge directement.
 - Commande `/challenge-dernier-post` : va chercher le dernier post créé dans les designs Canva NIIS 2027 et le challenge.
-- Connecteur GitHub officiel (https://api.githubcopilot.com/mcp/) : facultatif, il n'est pas nécessaire pour recevoir les mises à jour. Il peut demander un jeton GitHub personnel pour se connecter.
 
 ## Installer (et recevoir les mises à jour automatiquement)
 - **claude.ai / application Claude :** Personnaliser > Plugins > Ajouter > **Ajouter une marketplace**, entrer `serlaa/plug-in_com_niis2027`, installer le plugin **niis-comm**, puis activer **Synchroniser automatiquement**. Connecter ensuite Canva dans l'onglet Connecteurs du plugin.

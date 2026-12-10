@@ -22,12 +22,14 @@ Associer votre entreprise à une cause concrète sur votre territoire, aux côt�
 | Formats | Post texte + visuel, carrousel PDF « 6 façons de s'engager », annonce partenaire, relais par les profils de l'équipe | Post ou story « Merci à… », collab avec le compte du partenaire |
 | Appel à l'action | Une demande précise : un rôle, une date, un contact (jolan.garcia@iriig.fr) | Aller voir / suivre le partenaire |
 
-Mail (avec le pôle partenariats) : voir le guide « Parler aux entreprises » (une demande précise, la plaquette Professionnels, relance à une semaine).
+Mail (avec le pôle partenariats) : une demande précise, la plaquette Professionnels, relance à une semaine. Angles, accroches et mots qui marchent par interlocuteur : `references/guides-cibles.md`.
+
+Hashtags : #NIIS2027 #InnovationSolidaire #HebergementDUrgence #IRIIG #Lyon, plus le compte du partenaire tagué.
 
 ## Points de challenge propres à la campagne
 1. La 1re ligne parle de l'entreprise et de son intérêt, pas de nous.
 2. L'appel à l'action est une demande précise qui dit à l'entreprise comment s'engager : un rôle (sponsor, jury, mentor, don en nature…), une date et un contact. Jamais un vague « soutenez-nous ». Exemple : « Devenez sponsor de la NIIS ou rejoignez notre jury le 5 mars : écrivez à jolan.garcia@iriig.fr ».
 3. Aucune promesse de visibilité qu'on ne peut pas tenir.
-4. Une annonce partenaire n'est publiée qu'après signature confirmée par le pôle partenariats.
+4. Une annonce partenaire n'est publiée qu'après signature confirmée par le pôle partenariats. Tu ne peux pas le vérifier : demande à l'utilisateur si la signature est confirmée ; sans confirmation, le verdict est « hors stratégie ».
 5. Le partenaire est mis en valeur, tagué et cité correctement (nom, logo, ordre des logos).
 6. Le post s'inscrit dans la suite des posts Sponsors précédents.
