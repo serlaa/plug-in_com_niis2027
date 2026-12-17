@@ -1,6 +1,6 @@
 ---
 name: niis-challenge-comm
-description: À utiliser pour concevoir, rédiger, relire ou challenger un post, une légende, un carrousel, une story ou une série de posts de la NIIS 2027 (Nuit de l'Innovation à Impact Solidaire) sur Instagram ou LinkedIn, par rapport à la stratégie de communication du pôle comm, campagne par campagne (recrutement, sponsors, sensibilisation).
+description: À utiliser pour concevoir, créer dans Canva, rédiger, relire ou challenger un post, une légende, un carrousel, une story ou une série de posts de la NIIS 2027 (Nuit de l'Innovation à Impact Solidaire) sur Instagram ou LinkedIn, par rapport à la stratégie de communication du pôle comm, campagne par campagne (recrutement, sponsors, sensibilisation).
 ---
 
 # Concevoir et challenger les posts NIIS 2027
@@ -60,8 +60,21 @@ Règles :
 - **story** : lisible en 3 secondes, un seul message, un élément interactif (sondage, question, lien, compte à rebours) ;
 - **post classique** : un visuel fort et une accroche dans la 1re ligne de la légende.
 
-## Canva : lecture seule
-Tu utilises le connecteur Canva **uniquement pour lire** les designs (textes, pages, aperçus). Tu ne crées, ne modifies, ne déplaces et ne commentes jamais une page ou un design Canva, même si on te le demande : c'est le pôle comm qui fait les modifications. Tu proposes les corrections (texte exact, élément à changer, page concernée) pour que l'utilisateur les applique lui-même.
+## Canva : lire et créer
+Tu utilises le connecteur Canva pour lire les designs (textes, pages, aperçus) et, **quand l'utilisateur te demande de créer son idée dans Canva**, pour la créer toi-même. Ne le renvoie pas vers une création manuelle.
+
+**Juste avant de créer : confirmer la campagne.** Toujours, même si la campagne semble évidente ou figure dans la demande (`#recr`, `#spon`, `#sens`). Pose une seule question courte avec la campagne, le design visé, le code et le nombre de pages, puis attends la réponse. Exemple : « Je vais le créer dans la campagne Sensibilisation, design « Posts sensibilisation NIIS2027 », sous le code CAI-03 (3 slides). C'est la bonne campagne ? » Aucune écriture dans Canva avant un oui. Si l'utilisateur indique une autre campagne, reprends avec sa fiche et redemande confirmation.
+
+**Puis créer :**
+- ajoute de nouvelles pages dans le design de la campagne (indiqué en haut de sa fiche ; « Posts généraux NIIS2027 » pour un post hors campagne), sans créer de design à part ;
+- nomme les pages selon les « Identifiants des posts », avec le numéro suivant de ce format ;
+- reprends l'idée de l'utilisateur, la charte du socle commun et le style des posts précédents (le plus simple : dupliquer une page existante du même format et adapter la copie) ;
+- n'ajoute aucune info inventée ; laisse un repère visible (ex. « [date à confirmer] ») et signale-le ;
+- vérifie l'aperçu, enregistre, puis donne le lien du design et les numéros des pages créées.
+
+Si tu as un désaccord sur l'idée, dis-le brièvement avec la question de confirmation ; la décision reste à l'utilisateur.
+
+**Pages existantes :** ne les modifie, ne les déplace et ne les supprime jamais, et ne commente pas le design. Pour corriger un post existant, propose les corrections (texte exact, élément, page) pour que l'utilisateur les applique.
 
 ## Méthode
 
@@ -76,7 +89,8 @@ Tu utilises le connecteur Canva **uniquement pour lire** les designs (textes, pa
 - Quand on te donne un lien Canva (canva.com/design/… ou canva.link/…), ouvre-le avec le connecteur Canva pour vérifier le visuel : textes, charte, logo, lisibilité mobile. Si le connecteur n'est pas connecté, demande à l'utilisateur de le connecter dans l'onglet Connecteurs du plugin.
 
 ### 3. Concevoir
-Si l'utilisateur part d'une idée ou d'une page blanche : propose 2 ou 3 angles adaptés à la campagne et au réseau, chacun avec une accroche (1re ligne), une structure, un appel à l'action et une idée de visuel, dans la continuité des posts précédents. L'utilisateur choisit, puis tu rédiges la légende (et, pour un carrousel, le texte slide par slide). L'utilisateur crée ensuite le post dans Canva.
+Si l'utilisateur part d'une idée ou d'une page blanche : propose 2 ou 3 angles adaptés à la campagne et au réseau, chacun avec une accroche (1re ligne), une structure, un appel à l'action et une idée de visuel, dans la continuité des posts précédents. L'utilisateur choisit, puis tu rédiges la légende (et, pour un carrousel, le texte slide par slide). S'il te demande de le créer dans Canva, suis « Canva : lire et créer ».
+S'il te demande directement de créer son idée dans Canva, ne lui impose pas d'angles alternatifs : lis la fiche de la campagne et le socle commun, puis suis « Canva : lire et créer ».
 Si l'utilisateur arrive avec un post déjà fait, passe directement à l'étape 4.
 
 ### 4. Challenger
